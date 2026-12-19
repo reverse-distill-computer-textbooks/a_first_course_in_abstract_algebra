@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="670" height="194" viewBox="0 0 670 194" role="img" aria-labelledby="t d">
+<title id="t">Moving one mark around a square</title><desc id="d">One marked corner of a square can reach any of the four corners. The identity and reflection along its diagonal fix it.</desc>
+<rect width="670" height="194" fill="#eef6fa" rx="14"/>
+<g fill="#fff" stroke="#205376" stroke-width="3">
+<path d="M68 48h85v85H68z M219 48h85v85h-85z M370 48h85v85h-85z M521 48h85v85h-85z"/>
+</g>
+<g fill="#b42d36"><circle cx="68" cy="48" r="8"/><circle cx="304" cy="48" r="8"/><circle cx="455" cy="133" r="8"/><circle cx="521" cy="133" r="8"/></g>
+<path stroke="#205376" stroke-dasharray="5 4" d="M68 48l85 85"/>
+<text x="335" y="170" text-anchor="middle" fill="#173a50" font-family="system-ui,sans-serif" font-size="20">4 reachable corners × 2 fixing symmetries = 8</text>
+</svg>

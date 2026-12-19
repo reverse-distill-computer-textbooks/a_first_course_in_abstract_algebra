@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Start here",
+    "file": "docs/start.md",
+    "part": "Start"
+  },
+  {
+    "title": "Prelude · Sets and relations",
+    "file": "docs/00.md",
+    "part": "Numbered study notes"
+  },
+  {
+    "title": "Part I · Groups and subgroups",
+    "file": "docs/01.md",
+    "part": "Numbered study notes"
+  },
+  {
+    "title": "Part II · How groups are put together",
+    "file": "docs/02.md",
+    "part": "Numbered study notes"
+  },
+  {
+    "title": "Part III · Maps, quotients, and actions",
+    "file": "docs/03.md",
+    "part": "Numbered study notes"
+  },
+  {
+    "title": "IV · Building and decomposing groups",
+    "file": "docs/04.md",
+    "part": "Numbered study notes"
+  },
+  {
+    "title": "V · Arithmetic with two operations",
+    "file": "docs/05.md",
+    "part": "Numbered study notes"
+  },
+  {
+    "title": "VI · Constructing new rings and fields",
+    "file": "docs/06.md",
+    "part": "Numbered study notes"
+  },
+  {
+    "title": "VII · Commutative algebra",
+    "file": "docs/07.md",
+    "part": "Numbered study notes"
+  },
+  {
+    "title": "VIII · Beyond the base field",
+    "file": "docs/08.md",
+    "part": "Numbered study notes"
+  },
+  {
+    "title": "IX · Symmetries of equations",
+    "file": "docs/09.md",
+    "part": "Numbered study notes"
+  },
+  {
+    "title": "Edition and references",
+    "file": "docs/references.md",
+    "part": "References"
+  }
+]
